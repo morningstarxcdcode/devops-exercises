@@ -123,6 +123,55 @@ Our commitment is to provide a resource that is not only informative but also in
 <!-- prettier-ignore-end -->
 <!-- ALL-TOPICS-LIST:END -->
 
+## General DevOps Resources
+
+This section provides a curated list of external resources to deepen your understanding of DevOps principles and practices. These materials are selected for their clarity, depth, and relevance to both foundational concepts and advanced topics.
+
+### Foundational Learning
+
+*   **Introduction to DevOps - Great Learning**: A free course covering core DevOps concepts, containerization with Docker, and continuous integration with Jenkins.
+    *   [Link: Great Learning - Introduction to DevOps](https://www.mygreatlearning.com/academy/learn-for-free/courses/introduction-to-devops)
+    *   [Symbol: &#9733;] - Excellent starting point for beginners.
+
+*   **DevOps Certification Course - Intellipaat**: Designed by industry experts, this free course offers practical insights into DevOps processes and tools.
+    *   [Link: Intellipaat - DevOps Certification](https://intellipaat.com/devops-certification-free-course/)
+    *   [Symbol: &#9733;] - Industry-focused practical understanding.
+
+*   **DevOps Roadmap - GitHub**: A comprehensive guide outlining the DevOps landscape, with links to various learning resources for each technology.
+    *   [Link: GitHub - DevOps Roadmap](https://github.com/kamranahmedse/developer-roadmap/blob/master/devops-roadmap.md)
+    *   [Symbol: &#9733;] - Structured learning path.
+
+### Comprehensive Platforms
+
+*   **Coursera - DevOps Courses**: A wide range of courses from leading universities and companies like IBM, Google, and AWS. Many courses can be audited for free.
+    *   [Link: Coursera - DevOps Courses](https://www.coursera.org/courses?query=devops)
+    *   [Symbol: &#9733;] - Academic and industry-led courses.
+
+*   **KodeKloud - Hands-on DevOps Learning**: A highly-rated platform offering hands-on labs and certification paths for various DevOps tools and cloud providers.
+    *   [Link: KodeKloud](https://kodekloud.com/)
+    *   [Symbol: &#9733;] - Practical, hands-on experience.
+
+### Key DevOps Areas
+
+*   **Version Control (Git)**: Essential for collaborative development and managing code changes.
+    *   [Link: Pro Git Book](https://git-scm.com/book/en/v2)
+    *   [Symbol: &#9733;] - Definitive guide to Git.
+
+*   **Containerization and Orchestration (Docker & Kubernetes)**: Fundamental technologies for modern application deployment and management.
+    *   [Link: Docker Documentation](https://docs.docker.com/)
+    *   [Link: Kubernetes Documentation](https://kubernetes.io/docs/home/)
+    *   [Symbol: &#9733;] - Official documentation for in-depth learning.
+
+*   **Infrastructure as Code (Terraform & Ansible)**: Automate infrastructure provisioning and configuration.
+    *   [Link: Terraform Documentation](https://www.terraform.io/docs/)
+    *   [Link: Ansible Documentation](https://docs.ansible.com/)
+    *   [Symbol: &#9733;] - Guides for automating infrastructure.
+
+*   **Monitoring and Observability (Prometheus & Grafana)**: Tools for collecting, analyzing, and visualizing system metrics.
+    *   [Link: Prometheus Documentation](https://prometheus.io/docs/introduction/overview/)
+    *   [Link: Grafana Documentation](https://grafana.com/docs/)
+    *   [Symbol: &#9733;] - Essential for system health and performance.
+
 ## DevOps Applications
 
 <table>
